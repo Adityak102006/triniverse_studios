@@ -45,32 +45,25 @@ if (
   });
 }
 
-// Chapter reader dialog
-const chapterDialog = document.querySelector("#chapter-dialog");
-const openChapterButton = document.querySelector("#open-prologue");
-const closeChapterButton = chapterDialog?.querySelector(
-  ".chapter-dialog__close",
-);
-if (
-  chapterDialog &&
-  openChapterButton &&
-  closeChapterButton &&
-  typeof chapterDialog.showModal === "function"
-) {
-  openChapterButton.addEventListener("click", () => {
-    if (!chapterDialog.open) {
-      chapterDialog.showModal();
+// Chapter reader dialogs
+document.querySelectorAll("[data-open-chapter]").forEach((button) => {
+  const dialog = document.getElementById(button.getAttribute("aria-controls"));
+  const closeButton = dialog?.querySelector(".chapter-dialog__close");
+  if (!dialog || !closeButton || typeof dialog.showModal !== "function") return;
+  button.addEventListener("click", () => {
+    if (!dialog.open) {
+      dialog.showModal();
       document.body.classList.add("reader-open");
     }
   });
-  closeChapterButton.addEventListener("click", () => chapterDialog.close());
-  chapterDialog.addEventListener("click", (event) => {
-    if (event.target === chapterDialog) chapterDialog.close();
+  closeButton.addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
   });
-  chapterDialog.addEventListener("close", () =>
+  dialog.addEventListener("close", () =>
     document.body.classList.remove("reader-open"),
   );
-}
+});
 
 // Image viewer dialog (Work page)
 (function () {

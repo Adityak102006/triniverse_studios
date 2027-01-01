@@ -582,6 +582,20 @@ textarea {
   margin: 0 0 20px;
   font: italic clamp(1.8rem, 3vw, 2.4rem) / 1 var(--serif);
 }
+.button-outline {
+  background: transparent;
+  color: var(--ink);
+}
+.button-outline:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.novel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
 .novel-hero-copy .lead {
   max-width: 540px;
 }
@@ -703,6 +717,15 @@ body.reader-open {
 }
 .novel-chapter .chapter-opening {
   font: 500 clamp(1.2rem, 2.2vw, 1.5rem) / 1.65 var(--serif);
+}
+.novel-chapter .chapter-dateline {
+  margin: 0 0 1.4rem;
+  opacity: 0.72;
+}
+.novel-chapter .chapter-break {
+  margin: 2.2rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
 }
 .novel-chapter .chapter-ending {
   margin-top: 2rem;
