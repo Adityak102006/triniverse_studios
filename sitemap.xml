@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-DOMAIN.example/</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/work/</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/about/</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/novel/</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/team/</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/contact/</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/privacy/</loc></url>
-  <url><loc>https://YOUR-DOMAIN.example/terms/</loc></url>
+  <url><loc>https://triniversestudios.vercel.app/</loc></url>
+  <url><loc>https://triniversestudios.vercel.app/work/</loc></url>
+  <url><loc>https://triniversestudios.vercel.app/about/</loc></url>
+  <url><loc>https://triniversestudios.vercel.app/novel/</loc></url>
+  <url><loc>https://triniversestudios.vercel.app/team/</loc></url>
+  <url><loc>https://triniversestudios.vercel.app/contact/</loc></url>
+  <url><loc>https://triniversestudios.vercel.app/privacy/</loc></url>
+  <url><loc>https://triniversestudios.vercel.app/terms/</loc></url>
 </urlset>
